@@ -97,16 +97,22 @@ private void revealButtonSquare(Button buttonA, int row, int col)
 
 
 https://github.com/idontknow4831/images/blob/main/Screenshot%202026-08-30%20140337.png
+https://github.com/idontknow4831/images/blob/main/Screenshot%202026-08-30%20140337.png?raw=true
 
 https://github.com/idontknow4831/images/blob/main/Screenshot%202026-08-30%20140348.png
+https://github.com/idontknow4831/images/blob/main/Screenshot%202026-08-30%20140348.png?raw=true
 
 https://github.com/idontknow4831/images/blob/main/Screenshot%202026-08-30%20140358.png
+https://github.com/idontknow4831/images/blob/main/Screenshot%202026-08-30%20140358.png?raw=true
 
 https://github.com/idontknow4831/images/blob/main/Screenshot%202026-08-30%20140412.png
+https://github.com/idontknow4831/images/blob/main/Screenshot%202026-08-30%20140412.png?raw=true
 
 https://github.com/idontknow4831/images/blob/main/Screenshot%202026-08-30%20140420.png
+https://github.com/idontknow4831/images/blob/main/Screenshot%202026-08-30%20140420.png?raw=true
 
 https://github.com/idontknow4831/images/blob/main/Screenshot%202026-08-30%20140545.png
+https://github.com/idontknow4831/images/blob/main/Screenshot%202026-08-30%20140545.png?raw=true
 
 
 
