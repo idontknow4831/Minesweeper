@@ -96,14 +96,18 @@ private void revealButtonSquare(Button buttonA, int row, int col)
 
 
 
+https://github.com/idontknow4831/images/blob/main/Screenshot%202026-08-30%20140337.png
 
+https://github.com/idontknow4831/images/blob/main/Screenshot%202026-08-30%20140348.png
 
-<img width="302" height="233" alt="Screenshot 2026-08-30 140337" src="https://github.com/user-attachments/assets/58cb9a38-4754-4364-ba80-e81f734d8ec9" />
-<img width="596" height="630" alt="Screenshot 2026-08-30 140348" src="https://github.com/user-attachments/assets/55cd8b28-f985-4a33-a776-4cfa21ae3430" />
-<img width="596" height="628" alt="Screenshot 2026-08-30 140358" src="https://github.com/user-attachments/assets/c8fade25-97f1-4eb5-871b-a6418905ab4c" />
-<img width="596" height="632" alt="Screenshot 2026-08-30 140412" src="https://github.com/user-attachments/assets/7ace6f85-0fc4-4809-988f-b99db329734c" />
-<img width="156" height="180" alt="Screenshot 2026-08-30 140420" src="https://github.com/user-attachments/assets/943f3dcf-35b5-47e7-b898-73c4baa05c73" />
-<img width="152" height="181" alt="Screenshot 2026-08-30 140545" src="https://github.com/user-attachments/assets/5dbb9158-4ee5-4a8d-bdad-f45ef33897ce" />
+https://github.com/idontknow4831/images/blob/main/Screenshot%202026-08-30%20140358.png
+
+https://github.com/idontknow4831/images/blob/main/Screenshot%202026-08-30%20140412.png
+
+https://github.com/idontknow4831/images/blob/main/Screenshot%202026-08-30%20140420.png
+
+https://github.com/idontknow4831/images/blob/main/Screenshot%202026-08-30%20140545.png
+
 
 
 Упатство за играње
